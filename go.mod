@@ -1,6 +1,6 @@
 module github.com/kaito-project/keda-kaito-scaler
 
-go 1.26.11
+go 1.27.4
 
 require (
 	github.com/kaito-project/kaito v0.13.0-rc.3
